@@ -1,0 +1,158 @@
+.spinme {
+  animation: rotate-center ease-in-out 4s infinite; /* runs the 'rotate-centre' animation with linear timing (same pace all the way through) for eight seconds. Runs the animation twice. */
+  display: inline-block; /* Important so the animated element is not split to a new line */
+}
+
+@keyframes rotate-center {
+  /* The rotate animation code */
+  0% {
+    /* Rotate from 0 to 360 degrees */
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.bounceme1 {
+  animation: bounceme1 ease 2s infinite; /* runs the 'bounce' animation with ease timing (slow start and end) for two seconds. Runs the animation three times. */
+  display: inline-block;
+}
+
+@keyframes bounceme1 {
+  /* The bounce animation code */
+  0% {
+    transform: scale(1, 1) translateY(0); /* Starting position and actual size */
+  }
+  10% {
+    transform: scale(1.5, 0.8) translateY(0); /* Grow width and shrink height for pre bounce squash effect */
+  }
+  30% {
+    transform: scale(1, 1) translateY(-0rem); /* Return to actual size and move emoji up 100px from current position */
+  }
+  50% {
+    transform: scale(1, 1) translateY(0); /* Move emoji back to starting position */
+  }
+}
+
+.bounceme2 {
+  display: inline-block;
+  animation: bounceme2 1.5s ease-in-out infinite;
+}
+
+@keyframes bounceme2 {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+.scaleme {
+  animation: scale ease 2s infinite; /* runs the 'scale' animation with ease timing (slow start and end) for two seconds. Runs the animation forever. */
+  display: inline-block;
+}
+
+@keyframes scale {
+  /* The scale animation code */
+  0% {
+    transform: scale(1, 1);
+  }
+  20% {
+    transform: scale(1.1, 1.1);
+  }
+  40% {
+    transform: scale(1.2, 1.2);
+  }
+  60% {
+    transform: scale(1.1, 1.1);
+  }
+  80% {
+    transform: scale(1, 1);
+  }
+}
+
+.rollmeleft {
+  animation: rollleft ease 8s 1;
+  display: inline-block;
+}
+
+@keyframes rollleft {
+  /* The roll animation code */
+  from {
+    transform: translate(-60vw) rotate(0deg);
+  }
+
+  to {
+    transform: translate(0vw) rotate(360deg);
+  }
+}
+
+.rollmeright {
+  animation: rollright ease 8s 1;
+  display: inline-block;
+}
+
+@keyframes rollright {
+  /* The roll animation code */
+  from {
+    transform: translate(60vw) rotate(360deg);
+  }
+
+  to {
+    transform: translate(0vw) rotate(00deg);
+  }
+}
+
+.movemeleft {
+  animation: moveleft ease 8s 1;
+  display: inline-block;
+}
+
+@keyframes moveleft {
+  /* The move animation code */
+  from {
+    transform: translate(-60vw);
+  }
+
+  to {
+    transform: translate(0vw);
+  }
+}
+
+.movemeright {
+  animation: moveright ease 8s 1;
+  display: inline-block;
+}
+
+@keyframes moveright {
+  /* The move animation code */
+  from {
+    transform: translate(60vw);
+  }
+
+  to {
+    transform: translate(0vw);
+  }
+}
+
+@keyframes flip-card {
+  0%   { transform: rotateY(0deg); }
+  50%  { transform: rotateY(180deg); }
+  100% { transform: rotateY(0deg); }
+}
+
+.flipme {
+  display: inline-block;
+  animation: flip-card 2s ease-in-out infinite;
+}
+
+@keyframes text-color {
+  0%   { color: red; }
+  25%  { color: orange; }
+  50%  { color: lime; }
+  75%  { color: dodgerblue; }
+  100% { color: red; }
+}
+
+.colorchange {
+  animation: text-color 3s linear infinite;
+}
